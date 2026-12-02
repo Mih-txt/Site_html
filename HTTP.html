@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HTTP na prática</title>
+</head>
+<body>
+  <h1>HTTP na prática: requisição e resposta</h1>
+
+  <h2>O que é o HTTP</h2>
+  <p>HTTP (HyperText Transfer Protocol) é o protocolo que define como o navegador e o servidor web trocam mensagens. É por meio dele que o navegador pede páginas, imagens e outros recursos, e o servidor os envia de volta.</p>
+
+  <h2>Cliente, servidor, requisição e resposta</h2>
+  <ul>
+    <li><strong>Cliente:</strong> programa que faz o pedido, normalmente o navegador.</li>
+    <li><strong>Servidor:</strong> computador que armazena os recursos e responde aos pedidos.</li>
+    <li><strong>Requisição:</strong> mensagem enviada pelo cliente ao servidor, com método, endereço e cabeçalhos.</li>
+    <li><strong>Resposta:</strong> mensagem enviada pelo servidor ao cliente, com código de status, cabeçalhos e, em geral, o conteúdo.</li>
+  </ul>
+
+  <h2>Métodos GET e POST</h2>
+  <ul>
+    <li><strong>GET:</strong> solicita um recurso. Os parâmetros vão na URL e o método não deve alterar dados no servidor.</li>
+    <li><strong>POST:</strong> envia dados ao servidor, como os de um formulário. Os dados vão no corpo da requisição.</li>
+  </ul>
+
+  <h2>Exemplo de requisição HTTP</h2>
+  <pre>
+GET /index.html HTTP/1.1
+Host: www.exemplo.com.br
+User-Agent: Mozilla/5.0
+Accept: text/html
+  </pre>
+
+  <h2>Exemplo de resposta HTTP</h2>
+  <pre>
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Content-Length: 70
+
+&lt;html&gt;&lt;body&gt;&lt;h1&gt;Olá, Web!&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;
+  </pre>
+
+  <h2>Códigos de status HTTP</h2>
+  <ul>
+    <li><strong>200 OK:</strong> a requisição foi bem-sucedida e o recurso foi enviado.</li>
+    <li><strong>301 Moved Permanently:</strong> o recurso mudou de endereço de forma permanente.</li>
+    <li><strong>400 Bad Request:</strong> a requisição é inválida ou malformada.</li>
+    <li><strong>403 Forbidden:</strong> o servidor entendeu o pedido, mas o acesso é proibido.</li>
+    <li><strong>404 Not Found:</strong> o recurso solicitado não foi encontrado.</li>
+    <li><strong>500 Internal Server Error:</strong> erro interno no servidor ao processar o pedido.</li>
+  </ul>
+
+        <nav>
+    <a href="index.html">Início</a> |
+    <a href="historia_web.html">História da Web</a> |
+    <a href="http.html">HTTP</a> |
+    <a href="curriculo.html">Currículo</a> |
+    <a href="contato.html">Contato</a>
+  </nav>
+
+</body>
+</html>
